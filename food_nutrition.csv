@@ -1,0 +1,31 @@
+﻿food_id,food_name,calories,protein_g,carbohydrates_g,fat_g,fiber_g,sodium_mg,serving_size
+101,Paneer Butter Masala,420,18,24,25,3,250,Approximate restaurant serving
+102,Vegetable Biryani,380,8,65,9,3,250,Approximate restaurant serving
+103,Dal Tadka,210,11,25,7,3,250,Approximate restaurant serving
+104,Masala Dosa,300,6,45,10,3,250,Approximate restaurant serving
+105,Idli Sambar,220,8,40,3,3,250,Approximate restaurant serving
+106,Grilled Chicken,350,35,2,18,3,250,Approximate restaurant serving
+107,Vegetable Soup,120,4,18,3,3,250,Approximate restaurant serving
+108,Tomato Soup,140,3,20,5,3,250,Approximate restaurant serving
+109,Veg Hakka Noodles,330,9,55,8,3,250,Approximate restaurant serving
+110,Chicken Fried Rice,430,18,58,13,3,250,Approximate restaurant serving
+111,Margherita Pizza,450,18,48,20,3,250,Approximate restaurant serving
+112,Vegetable Salad,130,3,15,7,3,250,Approximate restaurant serving
+113,Fruit Salad,160,2,38,1,3,250,Approximate restaurant serving
+114,Oatmeal Bowl,250,9,38,7,3,250,Approximate restaurant serving
+115,Fresh Lime Water,20,0,5,0,3,250,Approximate restaurant serving
+116,Grilled Fish,320,30,2,15,3,250,Approximate restaurant serving
+117,Palak Paneer,290,16,12,17,3,250,Approximate restaurant serving
+118,Veg Sandwich,240,8,35,9,3,250,Approximate restaurant serving
+119,Chicken Sandwich,310,17,35,12,3,250,Approximate restaurant serving
+120,Chocolate Brownie,350,5,40,20,3,250,Approximate restaurant serving
+121,Moong Dal Khichdi,260,10,42,5,3,250,Approximate restaurant serving
+122,Chana Masala,280,14,42,5,3,250,Approximate restaurant serving
+123,Paneer Tikka,310,16,10,18,3,250,Approximate restaurant serving
+124,Chicken Soup,160,15,8,5,3,250,Approximate restaurant serving
+125,Greek Yogurt Bowl,190,12,20,6,3,250,Approximate restaurant serving
+126,Mushroom Soup,170,5,15,9,3,250,Approximate restaurant serving
+127,Veg Momos,220,6,35,5,3,250,Approximate restaurant serving
+128,Egg Bhurji,240,14,3,17,3,250,Approximate restaurant serving
+129,Grilled Vegetable Sandwich,230,9,38,6,3,250,Approximate restaurant serving
+130,Fresh Watermelon Juice,75,1,19,0,3,250,Approximate restaurant serving

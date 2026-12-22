@@ -1,0 +1,31 @@
+﻿food_id,food_name,category,cuisine,food_type,price,ingredients,preparation_time,calories,availability,allergens,mood_tags,health_tags,image,recipe_id
+101,Paneer Butter Masala,Main Course,Indian,Vegetarian,240,"Paneer, Tomato, Butter, Cream, Onion, Spices",25,420,Available,Milk,"Happy, Comfort, Relaxed",Protein Source,paneer_butter_masala.jpg,1001
+102,Vegetable Biryani,Main Course,Indian,Vegetarian,220,"Rice, Carrot, Beans, Peas, Spices",35,380,Available,,"Happy, Energetic, Comfort",Vegetable Rich,vegetable_biryani.jpg,1002
+103,Dal Tadka,Main Course,Indian,Vegetarian,160,"Yellow Lentils, Tomato, Onion, Garlic, Spices",20,210,Available,,"Relaxed, Comfort, Not Feeling Well","Protein Source, Fiber Source",dal_tadka.jpg,1003
+104,Masala Dosa,Breakfast,South Indian,Vegetarian,120,"Rice, Urad Dal, Potato, Onion, Spices",20,300,Available,,"Happy, Energetic",Vegetarian,masala_dosa.jpg,1004
+105,Idli Sambar,Breakfast,South Indian,Vegetarian,100,"Rice, Urad Dal, Lentils, Vegetables",20,220,Available,,"Relaxed, Tired, Not Feeling Well","Steamed, Fiber Source",idli_sambar.jpg,1005
+106,Grilled Chicken,Main Course,Continental,Non-Vegetarian,320,"Chicken, Olive Oil, Pepper, Herbs",30,350,Available,,"Energetic, Happy",Protein Rich,grilled_chicken.jpg,1006
+107,Vegetable Soup,Starters,Continental,Vegan,110,"Carrot, Beans, Cabbage, Vegetable Stock",15,120,Available,,"Relaxed, Stressed, Not Feeling Well","Light Meal, Vegetable Rich",vegetable_soup.jpg,1007
+108,Tomato Soup,Starters,Continental,Vegetarian,100,"Tomato, Butter, Pepper, Herbs",15,140,Available,Milk,"Relaxed, Sad, Comfort",Light Meal,tomato_soup.jpg,1008
+109,Veg Hakka Noodles,Main Course,Chinese,Vegetarian,180,"Noodles, Cabbage, Carrot, Capsicum, Soy Sauce",20,330,Available,"Gluten, Soy","Happy, Comfort",Vegetarian,veg_hakka_noodles.jpg,1009
+110,Chicken Fried Rice,Main Course,Chinese,Non-Vegetarian,230,"Rice, Chicken, Egg, Vegetables, Soy Sauce",25,430,Available,"Egg, Soy","Happy, Energetic",Protein Source,chicken_fried_rice.jpg,1010
+111,Margherita Pizza,Main Course,Italian,Vegetarian,280,"Pizza Dough, Tomato, Mozzarella, Basil",25,450,Available,"Gluten, Milk","Happy, Sad, Comfort",Vegetarian,margherita_pizza.jpg,1011
+112,Vegetable Salad,Healthy Food,Continental,Vegan,150,"Lettuce, Cucumber, Tomato, Carrot, Olive Oil",10,130,Available,,"Energetic, Relaxed","Fiber Rich, Light Meal",vegetable_salad.jpg,1012
+113,Fruit Salad,Healthy Food,International,Vegan,130,"Apple, Papaya, Banana, Pomegranate",10,160,Available,,"Happy, Energetic, Relaxed",Fiber Rich,fruit_salad.jpg,1013
+114,Oatmeal Bowl,Breakfast,International,Vegetarian,140,"Oats, Milk, Banana, Nuts",10,250,Available,"Milk, Nuts, Gluten (possible)","Tired, Energetic, Relaxed",Fiber Rich,oatmeal_bowl.jpg,1014
+115,Fresh Lime Water,Beverages,Indian,Vegan,60,"Lime, Water, Mint",5,20,Available,,"Stressed, Tired, Energetic",Refreshing,fresh_lime_water.jpg,1015
+116,Grilled Fish,Main Course,Continental,Non-Vegetarian,350,"Fish, Lemon, Herbs, Olive Oil",25,320,Available,Fish,"Energetic, Happy",Protein Source,grilled_fish.jpg,1016
+117,Palak Paneer,Main Course,Indian,Vegetarian,210,"Spinach, Paneer, Onion, Tomato, Spices",25,290,Available,Milk,"Happy, Relaxed","Vegetable Rich, Protein Source",palak_paneer.jpg,1017
+118,Veg Sandwich,Breakfast,Continental,Vegetarian,100,"Bread, Cucumber, Tomato, Lettuce, Butter",10,240,Available,"Gluten, Milk","Tired, Happy",Light Meal,veg_sandwich.jpg,1018
+119,Chicken Sandwich,Breakfast,Continental,Non-Vegetarian,160,"Bread, Chicken, Lettuce, Mayonnaise",15,310,Available,"Gluten, Egg","Energetic, Happy",Protein Source,chicken_sandwich.jpg,1019
+120,Chocolate Brownie,Desserts,International,Vegetarian,120,"Chocolate, Flour, Butter, Sugar, Eggs",30,350,Available,"Gluten, Milk, Egg","Happy, Sad, Comfort",Dessert,chocolate_brownie.jpg,1020
+121,Moong Dal Khichdi,Healthy Food,Indian,Vegetarian,150,"Rice, Moong Dal, Cumin, Turmeric",25,260,Available,,"Relaxed, Not Feeling Well, Tired","Soft Texture, Protein Source",moong_dal_khichdi.jpg,1021
+122,Chana Masala,Main Course,Indian,Vegan,180,"Chickpeas, Tomato, Onion, Spices",25,280,Available,,"Energetic, Happy","Protein Rich, Fiber Rich",chana_masala.jpg,1022
+123,Paneer Tikka,Starters,Indian,Vegetarian,220,"Paneer, Capsicum, Yogurt, Spices",25,310,Available,Milk,"Happy, Comfort",Protein Source,paneer_tikka.jpg,1023
+124,Chicken Soup,Starters,Continental,Non-Vegetarian,140,"Chicken, Carrot, Pepper, Stock",20,160,Available,,"Tired, Relaxed, Not Feeling Well",Protein Source,chicken_soup.jpg,1024
+125,Greek Yogurt Bowl,Healthy Food,International,Vegetarian,160,"Greek Yogurt, Berries, Seeds",5,190,Available,Milk,"Energetic, Relaxed",Protein Source,greek_yogurt_bowl.jpg,1025
+126,Mushroom Soup,Starters,Continental,Vegetarian,130,"Mushroom, Milk, Pepper, Herbs",20,170,Available,Milk,"Relaxed, Stressed",Light Meal,mushroom_soup.jpg,1026
+127,Veg Momos,Starters,Chinese,Vegetarian,120,"Flour, Cabbage, Carrot, Onion",20,220,Available,Gluten,"Happy, Comfort",Vegetable Rich,veg_momos.jpg,1027
+128,Egg Bhurji,Breakfast,Indian,Non-Vegetarian,130,"Egg, Onion, Tomato, Spices",12,240,Available,Egg,"Tired, Energetic",Protein Rich,egg_bhurji.jpg,1028
+129,Grilled Vegetable Sandwich,Healthy Food,Continental,Vegetarian,140,"Whole Wheat Bread, Vegetables, Olive Oil",15,230,Available,Gluten,"Energetic, Relaxed",Fiber Source,grilled_vegetable_sandwich.jpg,1029
+130,Fresh Watermelon Juice,Beverages,International,Vegan,80,"Watermelon, Water, Mint",5,75,Available,,"Happy, Tired, Relaxed",Refreshing,watermelon_juice.jpg,1030
